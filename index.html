@@ -7,478 +7,275 @@
 <meta name="description" content="Odegard's Body Shop in Great Falls, Montana. Collision repair, auto body work, and paint refinishing done right. 4.5 stars on Google. Call (406) 452-8691 for an estimate.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#1b1d20;
-    --steel:#2e3338;
-    --paper:#f4f1ea;
-    --paper-dark:#e9e4d8;
-    --orange:#d95f18;
-    --orange-deep:#b84c0e;
-    --line:#d7d0c2;
+    --black:#0e0f11;
+    --coal:#17181b;
+    --smoke:#212327;
+    --chrome:#c9ccd1;
+    --white:#f2f3f4;
+    --red:#d95f18;
+    --red-hot:#ef6d1f;
+    --line:#2c2e33;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
-    font-family:'Barlow',sans-serif;
-    background:var(--paper);
-    color:var(--ink);
-    line-height:1.6;
-    font-size:17px;
+    font-family:'Work Sans',sans-serif;
+    background:var(--black);
+    color:var(--chrome);
+    line-height:1.65;
+    font-size:16.5px;
   }
-  h1,h2,h3,.disp{font-family:'Barlow Condensed',sans-serif;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
+  h1,h2,h3,.disp{font-family:'Bebas Neue',sans-serif;font-weight:400;color:var(--white);letter-spacing:.03em;line-height:.95}
   a{color:inherit}
-  img,svg{max-width:100%;display:block}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
 
-  /* ---------- utility stripe ---------- */
-  .stripe{
-    height:10px;
-    background:repeating-linear-gradient(-45deg,var(--orange) 0 18px,var(--ink) 18px 36px);
-  }
+  /* pinstripe */
+  .pin{height:6px;background:linear-gradient(90deg,var(--red) 0 60%,var(--chrome) 60% 62%,transparent 62%)}
 
-  /* ---------- top bar ---------- */
-  .topbar{background:var(--ink);color:var(--paper);font-size:14px}
-  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:8px;padding-bottom:8px;gap:16px;flex-wrap:wrap}
-  .topbar a{text-decoration:none;color:var(--paper)}
-  .topbar a:hover{color:#f5a870}
-  .topbar .hours{opacity:.75}
-
-  /* ---------- header ---------- */
-  header.site{
-    background:var(--paper);
-    border-bottom:1px solid var(--line);
+  /* header */
+  header{
     position:sticky;top:0;z-index:50;
+    background:rgba(14,15,17,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
   }
-  header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:20px}
-  .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .logo-mark{
-    width:46px;height:46px;flex:none;
-    background:var(--ink);color:var(--paper);
-    display:grid;place-items:center;
-    font-family:'Barlow Condensed';font-weight:700;font-size:24px;
-    border-bottom:4px solid var(--orange);
+  header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px;gap:20px}
+  .logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .logo-badge{
+    width:44px;height:44px;flex:none;border:2px solid var(--red);
+    display:grid;place-items:center;transform:skewX(-8deg);
+    font-family:'Bebas Neue';font-size:20px;color:var(--white);
   }
-  .logo-text{font-family:'Barlow Condensed';font-weight:700;font-size:24px;text-transform:uppercase;line-height:1}
-  .logo-text small{display:block;font-family:'Barlow';font-weight:500;font-size:11px;letter-spacing:.22em;color:var(--orange-deep);text-transform:uppercase;margin-top:3px}
-  nav.main{display:flex;gap:28px;align-items:center}
-  nav.main a{text-decoration:none;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.06em}
-  nav.main a:hover{color:var(--orange-deep)}
+  .logo-badge span{transform:skewX(8deg)}
+  .logo-name{font-family:'Bebas Neue';font-size:24px;color:var(--white);letter-spacing:.04em;line-height:1}
+  .logo-name small{display:block;font-family:'Work Sans';font-size:10.5px;font-weight:600;letter-spacing:.3em;color:var(--red-hot);margin-top:4px;text-transform:uppercase}
+  nav{display:flex;gap:26px}
+  nav a{text-decoration:none;font-size:13.5px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--chrome)}
+  nav a:hover{color:var(--white)}
   .btn{
-    display:inline-block;background:var(--orange);color:#fff;text-decoration:none;
-    font-family:'Barlow Condensed';font-weight:700;font-size:19px;text-transform:uppercase;letter-spacing:.05em;
-    padding:12px 26px;border:none;cursor:pointer;
-    box-shadow:4px 4px 0 var(--ink);
-    transition:transform .12s ease, box-shadow .12s ease;
+    display:inline-block;text-decoration:none;cursor:pointer;
+    font-family:'Bebas Neue';font-size:20px;letter-spacing:.08em;
+    color:var(--white);background:var(--red);
+    padding:12px 30px;transform:skewX(-8deg);
+    border:none;transition:background .15s ease;
   }
-  .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
-  .btn.ghost{background:transparent;color:var(--paper);box-shadow:4px 4px 0 var(--orange);outline:2px solid var(--paper)}
-  .btn.ghost:hover{box-shadow:6px 6px 0 var(--orange)}
-  @media(max-width:820px){nav.main{display:none}}
+  .btn>span{display:inline-block;transform:skewX(8deg)}
+  .btn:hover{background:var(--red-hot)}
+  .btn.chrome{background:transparent;box-shadow:inset 0 0 0 2px var(--chrome)}
+  .btn.chrome:hover{box-shadow:inset 0 0 0 2px var(--white);background:rgba(255,255,255,.06)}
+  @media(max-width:800px){nav{display:none}}
 
-  /* ---------- hero ---------- */
+  /* hero */
   .hero{
+    position:relative;
     background:
-      linear-gradient(100deg, rgba(27,29,32,.94) 0%, rgba(27,29,32,.86) 45%, rgba(46,51,56,.78) 100%),
-      var(--steel) url('images/shop-bg.webp') center 30%/cover no-repeat;
-    color:var(--paper);
-    position:relative;
-    overflow:hidden;
+      linear-gradient(180deg, rgba(14,15,17,.82) 0%, rgba(14,15,17,.68) 55%, var(--black) 100%),
+      var(--coal) url('images/shop-bg.webp') center 30%/cover no-repeat;
+    text-align:center;
+    padding:110px 24px 96px;
   }
-  .hero::before{
-    content:"";position:absolute;inset:0;
-    background-image:radial-gradient(rgba(244,241,234,.06) 1px, transparent 1px);
-    background-size:22px 22px;
+  .hero .loc{
+    display:inline-flex;align-items:center;gap:14px;
+    font-size:13px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:var(--chrome);
+    margin-bottom:26px;
   }
-  .hero .wrap{
-    position:relative;
-    display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;
-    padding-top:84px;padding-bottom:84px;
+  .hero .loc::before,.hero .loc::after{content:"";width:44px;height:1px;background:var(--red)}
+  .hero h1{font-size:clamp(56px,9vw,110px)}
+  .hero h1 .amp{color:var(--red-hot)}
+  .hero .sub{
+    max-width:56ch;margin:24px auto 40px;color:#a9adb3;font-size:18px;
   }
-  .kicker{
-    display:inline-flex;align-items:center;gap:10px;
-    font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#f5a870;margin-bottom:20px;
+  .hero-btns{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+  .hero .est{
+    margin-top:44px;font-family:'Bebas Neue';font-size:15px;letter-spacing:.35em;color:#7c8087;text-transform:uppercase;
   }
-  .kicker::before{content:"";width:34px;height:2px;background:var(--orange)}
-  .hero h1{font-size:clamp(46px,7vw,84px);font-weight:700}
-  .hero h1 em{font-style:normal;color:var(--orange);display:block}
-  .hero p.lead{font-size:19px;max-width:46ch;margin:22px 0 32px;color:#cfd3d6}
-  .hero-ctas{display:flex;gap:18px;flex-wrap:wrap}
-  .rating{
-    margin-top:34px;display:inline-flex;align-items:center;gap:12px;
-    background:rgba(0,0,0,.28);padding:10px 16px;border-left:3px solid var(--orange);
-    text-decoration:none;font-size:15px;color:#cfd3d6;
-  }
-  .rating:hover{color:var(--paper)}
-  .rating .stars{color:#f2b01e;letter-spacing:2px;font-size:16px}
-  .rating strong{color:var(--paper)}
 
-  /* hero art */
-  .hero-art{position:relative}
-  .hero-art .plate{
-    background:var(--paper);color:var(--ink);
-    padding:34px 30px;
-    box-shadow:10px 10px 0 var(--orange);
-  }
-  .hero-art .plate h3{font-size:22px;margin-bottom:14px;border-bottom:3px solid var(--ink);padding-bottom:10px}
-  .hero-art ul{list-style:none}
-  .hero-art li{
-    display:flex;gap:12px;align-items:baseline;
-    padding:9px 0;border-bottom:1px dashed var(--line);font-weight:500;font-size:16px;
-  }
-  .hero-art li:last-child{border-bottom:none}
-  .hero-art li::before{content:"—";color:var(--orange-deep);font-weight:700}
-  @media(max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-top:60px;padding-bottom:60px}}
+  /* ticker */
+  .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--coal);overflow:hidden;padding:14px 0}
+  .ticker-in{display:flex;white-space:nowrap;animation:mv 30s linear infinite;width:max-content}
+  .ticker span{font-family:'Bebas Neue';font-size:17px;letter-spacing:.2em;color:var(--chrome);padding:0 30px;position:relative}
+  .ticker span::after{content:"//";position:absolute;right:-12px;color:var(--red)}
+  @keyframes mv{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
-  /* ---------- marquee ---------- */
-  .marquee{background:var(--ink);color:var(--paper);overflow:hidden;padding:13px 0;border-top:1px solid #000}
-  .marquee-inner{display:flex;gap:0;white-space:nowrap;animation:slide 28s linear infinite;width:max-content}
-  .marquee span{font-family:'Barlow Condensed';font-weight:600;font-size:17px;letter-spacing:.14em;text-transform:uppercase;padding:0 26px;position:relative}
-  .marquee span::after{content:"✦";position:absolute;right:-9px;color:var(--orange)}
-  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-  /* ---------- sections ---------- */
-  section{padding:88px 0}
-  .sec-head{margin-bottom:52px;max-width:640px}
-  .sec-head .kicker{color:var(--orange-deep)}
-  .sec-head .kicker::before{background:var(--orange-deep)}
-  .sec-head h2{font-size:clamp(34px,4.5vw,52px)}
-  .sec-head p{margin-top:14px;color:#4a4e53}
+  section{padding:92px 0}
+  .kick{font-family:'Bebas Neue';font-size:16px;letter-spacing:.4em;color:var(--red-hot);text-transform:uppercase;margin-bottom:12px}
+  .sec-h{font-size:clamp(38px,5vw,58px);margin-bottom:18px}
+  .sec-p{color:#a9adb3;max-width:60ch}
 
   /* services */
-  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);border:2px solid var(--ink)}
+  .svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
   .svc{
-    background:var(--paper);padding:30px 26px;position:relative;
-    transition:background .15s ease;
+    background:var(--coal);border:1px solid var(--line);padding:32px 28px;
+    position:relative;overflow:hidden;transition:border-color .15s ease,transform .15s ease;
   }
-  .svc:hover{background:var(--paper-dark)}
-  .svc .num{
-    font-family:'Barlow Condensed';font-weight:700;font-size:15px;color:var(--orange-deep);
-    letter-spacing:.18em;margin-bottom:14px;display:block;
-  }
-  .svc h3{font-size:24px;margin-bottom:10px}
-  .svc p{font-size:15.5px;color:#4a4e53}
-  @media(max-width:900px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:620px){.svc-grid{grid-template-columns:1fr}}
+  .svc::before{content:"";position:absolute;top:0;left:0;width:52px;height:4px;background:var(--red)}
+  .svc:hover{border-color:#41444b;transform:translateY(-3px)}
+  .svc h3{font-size:27px;margin-bottom:10px}
+  .svc p{font-size:15px;color:#9ea2a9}
+  @media(max-width:900px){.svcs{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.svcs{grid-template-columns:1fr}}
 
-  /* about */
-  .about{background:var(--paper-dark);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-  .about-art{
-    background:var(--steel);
-    aspect-ratio:4/3;
-    display:grid;place-items:center;
-    box-shadow:10px 10px 0 var(--ink);
-    position:relative;overflow:hidden;
+  /* split band */
+  .band{background:var(--coal);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .band .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+  .band blockquote{
+    font-family:'Bebas Neue';font-size:clamp(30px,3.6vw,44px);color:var(--white);line-height:1.1;
+    border-left:5px solid var(--red);padding-left:26px;
   }
-  .about-art::before{
-    content:"";position:absolute;inset:0;
-    background:repeating-linear-gradient(-45deg,transparent 0 40px,rgba(244,241,234,.04) 40px 80px);
-  }
-  .about h2{font-size:clamp(32px,4vw,46px);margin-bottom:20px}
-  .about p{margin-bottom:16px;color:#3c4045}
-  .about .sig{
-    font-family:'Barlow Condensed';font-weight:600;font-size:20px;text-transform:uppercase;
-    letter-spacing:.08em;color:var(--orange-deep);margin-top:8px;
-  }
-  .facts{display:flex;gap:0;margin-top:30px;border:2px solid var(--ink);width:max-content;max-width:100%;flex-wrap:wrap}
-  .fact{padding:16px 26px;border-right:2px solid var(--ink);background:var(--paper)}
-  .fact:last-child{border-right:none}
-  .fact b{display:block;font-family:'Barlow Condensed';font-size:30px;font-weight:700;color:var(--ink);line-height:1}
-  .fact span{font-size:12.5px;text-transform:uppercase;letter-spacing:.12em;color:#5a5e63}
-  @media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
-
-  /* process */
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;counter-reset:step}
-  .step{position:relative;padding-top:18px}
-  .step::before{
-    counter-increment:step;content:"0" counter(step);
-    font-family:'Barlow Condensed';font-weight:700;font-size:64px;color:transparent;
-    -webkit-text-stroke:1.5px var(--orange-deep);
-    position:absolute;top:-14px;left:0;line-height:1;opacity:.9;
-  }
-  .step h3{font-size:21px;margin:44px 0 8px}
-  .step p{font-size:15px;color:#4a4e53}
-  .step .bar{height:3px;background:var(--ink);width:44px;margin-top:14px}
-  @media(max-width:860px){.steps{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:540px){.steps{grid-template-columns:1fr}}
-
-  /* insurance banner */
-  .ins{
-    background:var(--orange);color:#fff;padding:56px 0;
-  }
-  .ins .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
-  .ins h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
-  .ins p{max-width:52ch;margin-top:8px;color:#ffe3d1}
-  .ins .btn{background:var(--ink);box-shadow:4px 4px 0 #fff}
-  .ins .btn:hover{box-shadow:6px 6px 0 #fff}
+  .band p{margin-top:22px;color:#a9adb3}
+  .marks{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);border:1px solid var(--line)}
+  .mark{background:var(--black);padding:26px 24px;text-align:center}
+  .mark b{display:block;font-family:'Bebas Neue';font-size:34px;color:var(--white);line-height:1}
+  .mark span{font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#7c8087}
+  @media(max-width:860px){.band .wrap{grid-template-columns:1fr}}
 
   /* visit */
-  .visit .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
-  .vcard{border:2px solid var(--ink);background:#fff}
-  .vcard .row{padding:22px 26px;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:baseline}
-  .vcard .row:last-child{border-bottom:none}
-  .vcard .lbl{font-family:'Barlow Condensed';font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.14em;color:var(--orange-deep);width:86px;flex:none}
-  .vcard .val{font-weight:500}
-  .vcard .val a{text-decoration:none;border-bottom:2px solid var(--orange);padding-bottom:1px}
-  .vcard .val a:hover{color:var(--orange-deep)}
-  .vcard .val small{display:block;color:#6a6e73;font-size:13.5px;margin-top:2px}
-  .bigphone{
-    display:block;text-align:center;background:var(--ink);color:var(--paper);text-decoration:none;
-    font-family:'Barlow Condensed';font-weight:700;font-size:clamp(28px,4vw,40px);
-    padding:22px 10px;letter-spacing:.03em;
+  .visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .vlist{border:1px solid var(--line);background:var(--coal)}
+  .vrow{display:flex;gap:20px;padding:22px 26px;border-bottom:1px solid var(--line);align-items:baseline}
+  .vrow:last-child{border-bottom:none}
+  .vlab{font-family:'Bebas Neue';font-size:16px;letter-spacing:.22em;color:var(--red-hot);width:92px;flex:none;text-transform:uppercase}
+  .vval{color:var(--white);font-weight:500}
+  .vval a{text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:2px}
+  .vval a:hover{color:var(--red-hot)}
+  .vval small{display:block;color:#7c8087;font-weight:400;font-size:13.5px;margin-top:3px}
+  .callplate{
+    margin-top:24px;display:block;text-align:center;text-decoration:none;
+    background:var(--red);color:var(--white);padding:20px;
+    font-family:'Bebas Neue';font-size:clamp(26px,3.4vw,36px);letter-spacing:.06em;
   }
-  .bigphone:hover{background:#000}
-  .bigphone small{display:block;font-family:'Barlow';font-size:12px;font-weight:600;letter-spacing:.24em;color:#f5a870;margin-bottom:4px}
-  .mapbox{border:2px solid var(--ink);box-shadow:10px 10px 0 var(--orange);height:100%;min-height:420px}
-  .mapbox iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.35) contrast(1.05)}
+  .callplate:hover{background:var(--red-hot)}
+  .callplate small{display:block;font-family:'Work Sans';font-size:11px;font-weight:600;letter-spacing:.3em;margin-bottom:4px;color:#ffe3d1;text-transform:uppercase}
+  .mapfr{border:1px solid var(--line);min-height:430px;height:100%}
+  .mapfr iframe{width:100%;height:100%;min-height:430px;border:0;filter:grayscale(1) invert(.92) contrast(.9)}
   @media(max-width:860px){.visit .wrap{grid-template-columns:1fr}}
 
-  /* footer */
-  footer{background:var(--ink);color:#9aa0a6;font-size:14px}
-  footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-  footer .fl{font-family:'Barlow Condensed';font-weight:700;font-size:20px;color:var(--paper);text-transform:uppercase}
-  footer .fl span{color:var(--orange)}
-  footer a{color:#cfd3d6;text-decoration:none}
-  footer a:hover{color:var(--orange)}
+  footer{border-top:1px solid var(--line);background:var(--coal);font-size:13.5px;color:#7c8087}
+  footer .wrap{padding:36px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+  footer .fname{font-family:'Bebas Neue';font-size:19px;color:var(--white);letter-spacing:.06em}
+  footer .fname em{color:var(--red-hot);font-style:normal}
+  footer a{text-decoration:none}
+  footer a:hover{color:var(--chrome)}
 
-  /* mobile call button */
   .float-call{
-    display:none;position:fixed;bottom:18px;left:18px;right:18px;z-index:99;
-    text-align:center;background:var(--orange);color:#fff;text-decoration:none;
-    font-family:'Barlow Condensed';font-weight:700;font-size:22px;text-transform:uppercase;letter-spacing:.06em;
-    padding:15px;box-shadow:0 6px 22px rgba(0,0,0,.35);
+    display:none;position:fixed;bottom:16px;left:16px;right:16px;z-index:99;
+    text-align:center;background:var(--red);color:var(--white);text-decoration:none;
+    font-family:'Bebas Neue';font-size:23px;letter-spacing:.08em;
+    padding:15px;box-shadow:0 8px 26px rgba(0,0,0,.5);
   }
-  @media(max-width:640px){.float-call{display:block} footer{padding-bottom:70px}}
+  @media(max-width:640px){.float-call{display:block} footer .wrap{padding-bottom:78px}}
 </style>
 </head>
 <body>
 
-<div class="topbar">
-  <div class="wrap">
-    <span class="hours">Mon–Fri · Open until 5:00 PM</span>
-    <a href="tel:+14064528691"><strong>(406) 452-8691</strong> — Call for a free estimate</a>
-  </div>
-</div>
-
-<header class="site">
+<header>
   <div class="wrap">
     <a class="logo" href="#top">
-      <span class="logo-mark">O</span>
-      <span class="logo-text">Odegard's Body Shop<small>Great Falls · Montana</small></span>
+      <span class="logo-badge"><span>O</span></span>
+      <span class="logo-name">Odegard's Body Shop<small>Great Falls, MT</small></span>
     </a>
-    <nav class="main">
+    <nav>
       <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#process">How It Works</a>
+      <a href="#shop">The Shop</a>
       <a href="#visit">Visit</a>
     </nav>
-    <a class="btn" href="tel:+14064528691">Call Now</a>
+    <a class="btn" href="tel:+14064528691"><span>Call the Shop</span></a>
   </div>
 </header>
+<div class="pin"></div>
 
-<div class="stripe"></div>
-
-<section class="hero" id="top" style="padding:0">
-  <div class="wrap">
-    <div>
-      <span class="kicker">Collision Repair &amp; Auto Paint</span>
-      <h1>Wrecked it?<br><em>We'll make it right.</em></h1>
-      <p class="lead">From fender benders to full collision repair, Odegard's has been putting Great Falls back on the road with honest work, straight answers, and paint that matches the first time.</p>
-      <div class="hero-ctas">
-        <a class="btn" href="tel:+14064528691">(406) 452-8691</a>
-        <a class="btn ghost" href="#visit">Get Directions</a>
-      </div>
-      <a class="rating" href="https://www.google.com/maps/search/?api=1&query=Odegard%27s%20Body%20Shop%2C%20Great%20Falls%2C%20MT" target="_blank" rel="noopener">
-        <span class="stars">★★★★★</span>
-        <span><strong>4.5 / 5</strong> · 22 reviews on Google</span>
-      </a>
-    </div>
-    <div class="hero-art">
-      <div class="plate">
-        <h3>The Shop Handles It</h3>
-        <ul>
-          <li>Collision &amp; accident repair</li>
-          <li>Paint &amp; refinishing</li>
-          <li>Dent &amp; hail damage</li>
-          <li>Frame straightening</li>
-          <li>Insurance claim work</li>
-          <li>Free written estimates</li>
-        </ul>
-      </div>
-    </div>
+<div class="hero" id="top">
+  <div class="loc">Great Falls &nbsp;·&nbsp; Montana</div>
+  <h1>Odegard's<br>Body Shop</h1>
+  <p class="sub">Collision repair, dent removal, and paint that matches the first time. Honest work and straight answers — that's how a body shop keeps a 4.5-star name.</p>
+  <div class="hero-btns">
+    <a class="btn" href="tel:+14064528691"><span>(406) 452-8691</span></a>
+    <a class="btn chrome" href="#services"><span>Our Services</span></a>
+    <a class="btn chrome" href="https://www.google.com/maps/search/?api=1&query=Odegard%27s%20Body%20Shop%2C%20Great%20Falls%2C%20MT" target="_blank" rel="noopener"><span>Directions</span></a>
   </div>
-</section>
+  <div class="est">Collision · Paint · Dent &amp; Hail · Insurance Work</div>
+</div>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-inner">
-    <span>Free Estimates</span><span>Insurance Claims Welcome</span><span>Color-Matched Paint</span><span>Locally Owned</span><span>Great Falls, MT</span><span>Free Estimates</span><span>Insurance Claims Welcome</span><span>Color-Matched Paint</span><span>Locally Owned</span><span>Great Falls, MT</span>
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-in">
+    <span>Collision Repair</span><span>Paint &amp; Refinish</span><span>Dent &amp; Hail</span><span>Frame Straightening</span><span>Insurance Claims</span><span>Free Estimates</span><span>Collision Repair</span><span>Paint &amp; Refinish</span><span>Dent &amp; Hail</span><span>Frame Straightening</span><span>Insurance Claims</span><span>Free Estimates</span>
   </div>
 </div>
 
 <section id="services">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">What We Do</span>
-      <h2>Body work, done the old-fashioned way — right.</h2>
-      <p>No upsells, no runaround. Bring it in, we'll tell you exactly what it needs and what it'll cost.</p>
-    </div>
-    <div class="svc-grid">
-      <div class="svc">
-        <span class="num">— 01</span>
-        <h3>Collision Repair</h3>
-        <p>Major or minor, we repair accident damage back to pre-wreck condition — panels, bumpers, structure, and everything in between.</p>
-      </div>
-      <div class="svc">
-        <span class="num">— 02</span>
-        <h3>Auto Paint &amp; Refinishing</h3>
-        <p>Factory color matching and full refinish work. Your repair should be invisible when we're done — that's the standard.</p>
-      </div>
-      <div class="svc">
-        <span class="num">— 03</span>
-        <h3>Dent &amp; Hail Damage</h3>
-        <p>Montana hail doesn't stand a chance. Door dings, parking lot damage, and storm repair without the drama.</p>
-      </div>
-      <div class="svc">
-        <span class="num">— 04</span>
-        <h3>Frame &amp; Structural</h3>
-        <p>A straight frame is a safe car. We measure and correct structural damage so your vehicle drives the way it should.</p>
-      </div>
-      <div class="svc">
-        <span class="num">— 05</span>
-        <h3>Insurance Claims</h3>
-        <p>We work with your insurance company directly and keep the paperwork moving, so the repair — not the claim — is your only concern.</p>
-      </div>
-      <div class="svc">
-        <span class="num">— 06</span>
-        <h3>Free Estimates</h3>
-        <p>Swing by the shop on 13th Ave SW. We'll look it over and hand you a straight, written estimate. No obligation.</p>
-      </div>
+    <div class="kick">What we do</div>
+    <h2 class="sec-h">Body work, done the old-fashioned way — right.</h2>
+    <p class="sec-p">No upsells, no runaround. Bring it in, we'll tell you exactly what it needs and what it'll cost.</p>
+    <div class="svcs">
+      <div class="svc"><h3>Collision Repair</h3><p>Major or minor, we repair accident damage back to pre-wreck condition — panels, bumpers, structure, and everything in between.</p></div>
+      <div class="svc"><h3>Paint &amp; Refinishing</h3><p>Factory color matching and full refinish work. Your repair should be invisible when we're done — that's the standard.</p></div>
+      <div class="svc"><h3>Dent &amp; Hail Damage</h3><p>Montana hail doesn't stand a chance. Door dings, parking lot damage, and storm repair without the drama.</p></div>
+      <div class="svc"><h3>Frame &amp; Structural</h3><p>A straight frame is a safe car. We measure and correct structural damage so your vehicle drives the way it should.</p></div>
+      <div class="svc"><h3>Insurance Claims</h3><p>We work with your insurance company directly and keep the paperwork moving, so the repair — not the claim — is your only concern.</p></div>
+      <div class="svc"><h3>Free Estimates</h3><p>Swing by the shop on 13th Ave SW. We'll look it over and hand you a straight, written estimate. No obligation.</p></div>
     </div>
   </div>
 </section>
 
-<section class="about" id="about">
-  <div class="wrap">
-    <div class="about-art" aria-hidden="true">
-      <svg viewBox="0 0 400 300" width="86%" xmlns="http://www.w3.org/2000/svg" fill="none">
-        <!-- stylized car outline -->
-        <path d="M40 200 L70 195 Q85 150 130 140 L160 112 Q168 104 180 104 L250 104 Q262 104 272 114 L298 140 Q350 148 362 168 L368 195 L360 200" stroke="#f4f1ea" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M175 112 L160 140 L230 140 L230 112 Z M242 112 L242 140 L288 140 L266 116 Q262 112 254 112 Z" stroke="#f4f1ea" stroke-width="4" stroke-linejoin="round"/>
-        <circle cx="115" cy="200" r="26" stroke="#d95f18" stroke-width="6"/>
-        <circle cx="115" cy="200" r="9" stroke="#f4f1ea" stroke-width="4"/>
-        <circle cx="300" cy="200" r="26" stroke="#d95f18" stroke-width="6"/>
-        <circle cx="300" cy="200" r="9" stroke="#f4f1ea" stroke-width="4"/>
-        <path d="M145 200 L270 200" stroke="#f4f1ea" stroke-width="5" stroke-linecap="round"/>
-        <path d="M30 240 L370 240" stroke="#f4f1ea" stroke-width="3" stroke-dasharray="14 12" opacity=".5"/>
-        <text x="200" y="285" text-anchor="middle" fill="#f5a870" font-family="Barlow Condensed, sans-serif" font-size="19" letter-spacing="6">GREAT FALLS · MONTANA</text>
-      </svg>
-    </div>
-    <div>
-      <span class="kicker">The Shop</span>
-      <h2>A Great Falls name you can take at its word.</h2>
-      <p>Odegard's Body Shop sits on 13th Ave SW, and the work speaks for itself — a 4.5-star reputation built one repaired car at a time, not one ad at a time.</p>
-      <p>We keep it simple: look the vehicle over honestly, quote it straight, fix it right, and get you back on the road. That's how a body shop earns its neighbors' trust, and we intend to keep it.</p>
-      <p class="sig">— The Odegard's Crew</p>
-      <div class="facts">
-        <div class="fact"><b>4.5★</b><span>Google rating</span></div>
-        <div class="fact"><b>Local</b><span>Owned &amp; operated</span></div>
-        <div class="fact"><b>Free</b><span>Estimates</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="process">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">How It Works</span>
-      <h2>From banged up to back on the road.</h2>
-    </div>
-    <div class="steps">
-      <div class="step">
-        <h3>Stop By or Call</h3>
-        <p>Bring the vehicle in or give us a call at (406) 452-8691 and tell us what happened.</p>
-        <div class="bar"></div>
-      </div>
-      <div class="step">
-        <h3>Straight Estimate</h3>
-        <p>We inspect the damage and write you an honest, itemized estimate — free of charge.</p>
-        <div class="bar"></div>
-      </div>
-      <div class="step">
-        <h3>We Do the Work</h3>
-        <p>Body, frame, and paint handled in-house. We deal with your insurance company along the way.</p>
-        <div class="bar"></div>
-      </div>
-      <div class="step">
-        <h3>Drive It Home</h3>
-        <p>You get your car back looking the way it did before the wreck — or better.</p>
-        <div class="bar"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="ins" style="padding:56px 0">
+<section class="band" id="shop">
   <div class="wrap">
     <div>
-      <h2>Been in an accident? Don't let the claim push you around.</h2>
-      <p>You have the right to choose your repair shop. Tell your insurance company you're taking it to Odegard's — we'll handle it from there.</p>
+      <div class="kick">The shop</div>
+      <blockquote>"A Great Falls name<br>you can take at its word."</blockquote>
+      <p>Odegard's sits on 13th Ave SW, and the work speaks for itself — a 4.5-star reputation built one repaired car at a time, not one ad at a time. Look it over honestly, quote it straight, fix it right. That's the whole playbook.</p>
     </div>
-    <a class="btn" href="tel:+14064528691">Talk to the Shop</a>
+    <div class="marks">
+      <div class="mark"><b>★ 4.5</b><span>22 Google reviews</span></div>
+      <div class="mark"><b>Local</b><span>Owned &amp; operated</span></div>
+      <div class="mark"><b>Free</b><span>Written estimates</span></div>
+      <div class="mark"><b>Mon–Fri</b><span>Open until 5 PM</span></div>
+    </div>
   </div>
 </section>
 
 <section class="visit" id="visit">
   <div class="wrap">
     <div>
-      <div class="sec-head" style="margin-bottom:34px">
-        <span class="kicker">Visit the Shop</span>
-        <h2>Come see us on 13th Ave SW.</h2>
-      </div>
-      <div class="vcard">
-        <div class="row">
-          <span class="lbl">Address</span>
-          <span class="val">
+      <div class="kick">Find us</div>
+      <h2 class="sec-h">13th Ave SW, Great Falls.</h2>
+      <div class="vlist">
+        <div class="vrow">
+          <span class="vlab">Address</span>
+          <span class="vval">
             <a href="https://www.google.com/maps/search/?api=1&query=Odegard%27s%20Body%20Shop%2C%20Great%20Falls%2C%20MT" target="_blank" rel="noopener">1336 13th Ave SW, Great Falls, MT 59404</a>
             <small>Just off Fox Farm Road, southwest Great Falls</small>
           </span>
         </div>
-        <div class="row">
-          <span class="lbl">Hours</span>
-          <span class="val">Monday – Friday, open until 5:00 PM<small>Give us a call to confirm same-day availability</small></span>
+        <div class="vrow">
+          <span class="vlab">Phone</span>
+          <span class="vval"><a href="tel:+14064528691">(406) 452-8691</a></span>
         </div>
-        <div class="row">
-          <span class="lbl">Phone</span>
-          <span class="val"><a href="tel:+14064528691">(406) 452-8691</a></span>
+        <div class="vrow">
+          <span class="vlab">Hours</span>
+          <span class="vval">Monday – Friday, open until 5:00 PM<small>Call ahead to confirm same-day availability</small></span>
         </div>
       </div>
-      <a class="bigphone" href="tel:+14064528691" style="margin-top:26px">
-        <small>Tap to call the shop</small>
-        (406) 452-8691
-      </a>
+      <a class="callplate" href="tel:+14064528691"><small>Tap to call</small>(406) 452-8691</a>
     </div>
-    <div class="mapbox">
+    <div class="mapfr">
       <iframe title="Map to Odegard's Body Shop" src="https://maps.google.com/maps?q=Odegard%27s%20Body%20Shop%2C%201336%2013th%20Ave%20SW%2C%20Great%20Falls%2C%20MT%2059404&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </div>
 </section>
 
-<div class="stripe"></div>
-
+<div class="pin"></div>
 <footer>
   <div class="wrap">
-    <span class="fl">Odegard's <span>Body Shop</span></span>
+    <span class="fname">Odegard's <em>Body Shop</em></span>
     <span>1336 13th Ave SW, Great Falls, MT 59404 · <a href="tel:+14064528691">(406) 452-8691</a></span>
-    <span>© <span id="yr">2026</span> Odegard's Body Shop</span>
+    <span>© 2026 Odegard's Body Shop</span>
   </div>
 </footer>
 
-<a class="float-call" href="tel:+14064528691">📞 Call (406) 452-8691</a>
-
-<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<a class="float-call" href="tel:+14064528691">Call (406) 452-8691</a>
 
 </body>
 </html>
